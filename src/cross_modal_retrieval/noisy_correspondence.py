@@ -82,3 +82,36 @@ def confidence_weighted_contrastive_loss(
     text_loss = F.cross_entropy(logits.transpose(-1, -2), labels, reduction="none")
     return ((image_loss + text_loss) * 0.5 * weights).sum() / weights.sum().clamp_min(1e-8)
 
+
+def compatibility_target_contrastive_loss(
+    image_features: Tensor,
+    text_features: Tensor,
+    compatibility: Tensor,
+    temperature: float = 0.07,
+) -> Tensor:
+    """Compute CorLIP-style symmetric cross-entropy against row/col-normalized compatibility targets.
+
+    ``compatibility`` is a nonnegative ``[N_img, N_txt]`` matrix encoding fact-level or
+    partial-overlap agreement between image ``i`` and text ``j`` (with positive row/col sums).
+    """
+
+    if compatibility.ndim != 2:
+        raise ValueError("compatibility must be a 2D [N_img, N_txt] matrix")
+    if compatibility.shape != (image_features.shape[0], text_features.shape[0]):
+        raise ValueError("compatibility shape must match (len(image_features), len(text_features))")
+    if temperature <= 0:
+        raise ValueError("temperature must be positive")
+
+    image_features = F.normalize(image_features, dim=-1)
+    text_features = F.normalize(text_features, dim=-1)
+    logits = (image_features @ text_features.transpose(-1, -2)) / temperature
+
+    comp = compatibility.detach().clamp_min(0.0).float()
+    q_i2t = comp / comp.sum(dim=1, keepdim=True).clamp_min(1e-8)
+    q_t2i = comp.T / comp.T.sum(dim=1, keepdim=True).clamp_min(1e-8)
+
+    loss_i2t = -(q_i2t * F.log_softmax(logits, dim=1)).sum(dim=1).mean()
+    loss_t2i = -(q_t2i * F.log_softmax(logits.T, dim=1)).sum(dim=1).mean()
+    return 0.5 * (loss_i2t + loss_t2i)
+
+

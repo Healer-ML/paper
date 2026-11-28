@@ -2,7 +2,7 @@
 
 [返回三方向论文总览](README.md) · [跨模态检索年度目录](../README.md#cross-modal) · [研究论文导航](README.md)
 
-**检索与代码核验截止：2026-10-12。** 本专题聚焦图文/视觉语言检索中的假负样本（false negatives, FNs）：训练时未被标注为配对、却与锚点语义相关的图像—文本对。主表优先收录明确处理假负样本的会议论文；另列错误正配对/噪声对应方法，因为它们常被泛称为“负样本抑制”，但问题定义并不相同。中文摘要为内容释义。代码状态只在论文页、作者主页或与论文明确关联的作者仓库中核验；“本次未找到”不等于证明代码从未发布。
+**检索与代码核验截止：2026-10-12（2026-11-29 增补核验 NeurIPS 2026 CorLIP）。** 本专题聚焦图文/视觉语言检索中的假负样本（false negatives, FNs）：训练时未被标注为配对、却与锚点语义相关的图像—文本对。主表优先收录明确处理假负样本的会议论文；另列错误正配对/噪声对应方法，因为它们常被泛称为“负样本抑制”，但问题定义并不相同。中文摘要为内容释义。代码状态只在论文页、作者主页或与论文明确关联的作者仓库中核验；“本次未找到”不等于证明代码从未发布。
 
 ## 问题边界：先分清标签错在哪一边
 
@@ -25,6 +25,7 @@
 | [MAFA: Managing False Negatives for Vision-Language Pre-training](https://openaccess.thecvf.com/content/CVPR2024/html/Byun_MAFA_Managing_False_Negatives_for_Vision-Language_Pre-training_CVPR_2024_paper.html) — **CVPR·2024** | 面向网络采集图文数据天然存在的一对多语义关系，先通过 connection mining 找出未标注的相关配对并将假负例转为正例，再对图文对比损失使用 label smoothing；结合分组小批次采样，改善视觉语言预训练，并考察下游检索等任务。 | [作者官方实现](https://github.com/jaeseokbyun/MAFA)；CVPR 论文页也给出仓库。**已核验** |
 | [False Negatives Consensus Suppression for Text-to-Image Person Re-identification](https://doi.org/10.1109/ICME59968.2025.11209807) — **ICME·2025** | 面向文本搜行人图像，指出同一行人或语义高度相近的行人描述可能被当作负例。FNCD 以双粒度线索一致检测潜在假负样本，AFNS 再按样本自适应调整其相似度权重，以减轻错误排斥对细粒度图文对齐的影响。 | 检索到 IEEE 论文记录；**本次未找到可确认的作者公开代码仓库**。不把第三方目录或相似项目记作官方代码。 |
 | [TriSim: Tri-Dimensional Similarity Modeling with Extreme Value Theory for False-Negative Mitigation in Remote Sensing Image-Text Retrieval](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_TriSim_Tri-Dimensional_Similarity_Modeling_with_Extreme_Value_Theory_for_False-Negative_CVPR_2026_paper.html) — **CVPR·2026** | 面向遥感图文检索，联合建模图—图、图—文、文—文三种相似度，避免仅凭单一跨模态阈值识别假负例；通过 Mahalanobis 距离与极值理论拟合尾部分布筛选候选，再用概率权重控制 triplet loss，并通过模态内显著区域差异强化判别特征。 | CVPR 官方论文页目前列出论文/PDF，未列代码；**本次未找到可确认的作者公开代码仓库**。 |
+| [Rethinking Contrastive Targets in Radiology Language-Image Pretraining](https://arxiv.org/abs/2611.24016) — **NeurIPS·2026** | 面向共享结构事实包（固定空间/解剖结构 + 有限状态组合）图文对，从理论上将 CLIP 梯度正交分解为有效语义项与恒定身份偏置项，统一证明假负样本为何引发训练后期“先升后降（捷径漂移）”与“大批量崩溃”；提出 CorLIP，不改模型与优化器，仅用原子蕴含或部分事实一致率构造行列归一化兼容度目标矩阵替代 one-hot 配对目标，稳定支持 $B=2048$ 扩展。详见[精读笔记](notes/CorLIP_NeurIPS2026.md)与[本地 PDF](pdfs/2026_NeurIPS_CorLIP_Rethinking_Contrastive_Targets.pdf)。 | [斯坦福作者官方仓库](https://github.com/yhygao/CorLIP)。**已核验** |
 
 ## 二、相邻但不同：错误正配对与噪声对应
 
@@ -49,6 +50,7 @@
 | 软标签与语义扩展 | LG、CUSA、PCME++ | 用语言/单模态语义或概率嵌入补充潜在正关系 | 适合一对多、多描述及标签不完备数据 | 伪正例过多会稀释判别性；标注数据要支持多正样本验证 |
 | 关系挖掘与显式重标 | MAFA | 发现隐含跨模态边，将部分负例转为正例并平滑对比目标 | 适用于大规模图文预训练 | 关系挖掘成本、阈值及错误关联传播需评估 |
 | 多视角相似度与尾部统计 | TriSim | 图图、图文、文文三视角共同判断，极值统计识别疑似假负例 | 尤其针对遥感影像“同类场景高度相似” | 统计假设、阈值及数据域迁移可能影响识别；当前代码未确认公开 |
+| 事实兼容度目标修正 | CorLIP | 解析图像状态与文本断言，按蕴含或部分事实一致率将未配对兼容样本纳入归一化对比目标 | 零架构改动消除身份梯度偏置、解决先升后降并解锁大 Batch 扩展 | 需谨慎选择事实粒度（粗粒度利于泛化、细粒度保方位区分度） |
 | 错配正例修复 | NCR、RCL、CRCL、CREAM、NPC、RDE、L2RM | 过滤、降权、校正或重新匹配错误正配对；个别方法也利用负例中的语义一致性 | 处理网络采集数据中错标/错配监督 | 与 FN 定义不同；比较实验需分别控制 FP、FN，不能只报统一“噪声率” |
 
 ## 四、结论与可复用的实验建议

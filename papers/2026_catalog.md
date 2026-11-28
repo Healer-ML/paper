@@ -11,6 +11,7 @@
 
 | 论文 | 期刊/会议 | 年份 | 论文 | 代码 | 方法分析 |
 |---|---|---:|---|---|---|
+| Rethinking Contrastive Targets in Radiology Language-Image Pretraining | NeurIPS 2026 | 2026 | [arXiv](https://arxiv.org/abs/2611.24016) · [PDF](pdfs/2026_NeurIPS_CorLIP_Rethinking_Contrastive_Targets.pdf) · [精读笔记](notes/CorLIP_NeurIPS2026.md) | [CorLIP](https://github.com/yhygao/CorLIP) | 梯度正交分解证明 one-hot 目标在共享结构数据上的恒定身份偏置，用事实兼容度归一化目标消除后期捷径退化并解锁大 Batch 训练。 |
 | Pseudo-Text Guided Robust Learning for Noisy Correspondence in Cross-Modal Retrieval | IEEE Transactions on Image Processing (TIP) | 2026 | [IEEE](https://ieeexplore.ieee.org/abstract/document/11455609) | [PTRL](https://github.com/shidan0122/PTRL) | 用 pseudo-text 替换噪声文本，结合噪声划分与 robust InfoNCE；适合高噪声图文配对。 |
 | Robust Semi-paired Multimodal Learning for Cross-modal Retrieval | AAAI 2026, Oral | 2026 | [AAAI](https://ojs.aaai.org/index.php/AAAI/article/view/39684) | [RCSL](https://github.com/QinYang79/RCSL) | 只使用少量 paired data 与大量 unpaired data；SDL 学习配对对齐，RCM 从伪配对中挖掘可靠关联。 |
 | Noisy Correspondence Learning with Modality Gap Direction Correction | AAAI 2026 | 2026 | [AAAI](https://doi.org/10.1609/aaai.v40i12.37984) | [MGCS](https://github.com/wwyq1/MGCS) | 建模 sample-level alignment drift，用 modality-gap corrected similarity 改善 clean/noisy pair 分离。 |

@@ -12,9 +12,9 @@
 **专题导航：** [跨模态对齐中的负样本抑制](papers/negative-sample-suppression.md)（假负样本、噪声对应与代码核验）
 
 <details>
-<summary><strong>展开年度论文目录 · 332 篇（2021–2026）</strong></summary>
+<summary><strong>展开年度论文目录 · 333 篇（2021–2026）</strong></summary>
 
-**按年直达：** [2021 · 22篇](#year-2021) · [2022 · 27篇](#year-2022) · [2023 · 26篇](#year-2023) · [2024 · 72篇](#year-2024) · [2025 · 93篇](#year-2025) · [2026 · 92篇](#year-2026)
+**按年直达：** [2021 · 22篇](#year-2021) · [2022 · 27篇](#year-2022) · [2023 · 26篇](#year-2023) · [2024 · 72篇](#year-2024) · [2025 · 93篇](#year-2025) · [2026 · 93篇](#year-2026)
 
 
 <details id="year-2021">
@@ -493,12 +493,13 @@
 </details>
 
 <details id="year-2026">
-<summary>2026 · 92 篇</summary>
+<summary>2026 · 93 篇</summary>
 
-### 噪声对应鲁棒检索 · 6 篇
+### 噪声对应与假负样本目标修正 · 7 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [Rethinking Contrastive Targets in Radiology Language-Image Pretraining](papers/notes/CorLIP_NeurIPS2026.md) | 证明固定结构事实包数据下 one-hot 配对目标会产生确定性身份梯度偏置，导致先升后降与大批量崩溃；提出 CorLIP 事实兼容度目标修正。 | NeurIPS | [Code](https://github.com/yhygao/CorLIP) · [PDF](papers/pdfs/2026_NeurIPS_CorLIP_Rethinking_Contrastive_Targets.pdf) |
 | Pseudo-Text Guided Robust Learning for Noisy Correspondence in Cross-Modal Retrieval | 用伪文本识别并修正噪声描述，结合鲁棒对比学习提升高噪声图文检索表现。 | TIP | [Code](https://github.com/shidan0122/PTRL) |
 | Robust Semi-paired Multimodal Learning for Cross-modal Retrieval | 联合少量配对样本和大量非配对数据，通过配对语义学习与可靠伪配对挖掘实现半配对检索。 | AAAI | [Code](https://github.com/QinYang79/RCSL) |
 | Noisy Correspondence Learning with Modality Gap Direction Correction | 建模样本级图文对齐漂移并校正模态间隙方向，提高噪声对应识别和跨模态检索质量。 | AAAI | [Code](https://github.com/wwyq1/MGCS) |

@@ -1,6 +1,7 @@
 import torch
 
 from cross_modal_retrieval.noisy_correspondence import (
+    compatibility_target_contrastive_loss,
     confidence_weighted_contrastive_loss,
     drift_corrected_similarity,
     partition_pairs,
@@ -16,6 +17,8 @@ def test_noisy_correspondence_primitives():
     assert scores.shape == (4,)
     assert int(noisy.sum() + ambiguous.sum() + clean.sum()) == 4
     assert confidence_weighted_contrastive_loss(image, text, torch.ones(4)).item() >= 0
+    comp = torch.eye(4) + 0.25 * torch.diag(torch.ones(3), diagonal=1)
+    assert compatibility_target_contrastive_loss(image, text, comp).item() >= 0
 
 
 def test_fuzzy_alignment_shape():
