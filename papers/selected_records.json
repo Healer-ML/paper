@@ -1,5 +1,66 @@
 [
   {
+    "title": "VIGOR: Cross-View Image Geo-Localization beyond One-to-One Retrieval",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "venue_abbr": "CVPR",
+    "year": 2021,
+    "paper_url": "https://arxiv.org/abs/2011.12172",
+    "code_url": "https://github.com/Jeff-Zilence/VIGOR",
+    "pdf_path": "papers/pdfs/2021_CVPR_VIGOR_Beyond_One_to_One_Retrieval.pdf",
+    "note_path": "papers/notes/VIGOR_CVPR2021.md",
+    "abstract_zh": "论证高分大图无缝覆盖必须采用滑窗重叠切块以防止边缘目标截断，提出半正样本（Semi-Positive）概念、IoU 比例相似度约束损失及严格 R@1 + 重叠覆盖 Hit Rate 双指标评测协议。",
+    "reuse_modules": [
+      "sliding_window_semi_positive_protocol",
+      "iou_ratio_loss",
+      "overlap_hit_rate_metric"
+    ]
+  },
+  {
+    "title": "Sample4Geo: Hard Negative Sampling For Cross-View Geo-Localisation",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "venue_abbr": "ICCV",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2303.11851",
+    "code_url": "https://github.com/Skyy93/Sample4Geo",
+    "pdf_path": "papers/pdfs/2023_ICCV_Sample4Geo_Hard_Negative_Sampling.pdf",
+    "note_path": "papers/notes/Sample4Geo_ICCV2023.md",
+    "abstract_zh": "结合空间近邻采样与动态特征相似度难例采样训练对称 InfoNCE，系统对比无重叠对齐库（CVUSA/CVACT）与 50% 滑窗重叠库（VIGOR）的 R@1 落差，并并列汇报屏蔽重叠半正样本干扰后的 Hit Rate。",
+    "reuse_modules": [
+      "intra_source_spatial_sampler",
+      "masked_semi_positive_hit_rate"
+    ]
+  },
+  {
+    "title": "Towards a Visual-Language Foundation Model for Computational Pathology (CONCH)",
+    "venue": "Nature Medicine",
+    "venue_abbr": "Nat. Med.",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2307.12914",
+    "code_url": "https://github.com/mahmoodlab/CONCH",
+    "pdf_path": "papers/pdfs/2024_NatMed_CONCH_Computational_Pathology_VLM.pdf",
+    "note_path": "papers/notes/CONCH_NatMed2024.md",
+    "abstract_zh": "基于 117 万对组织病理图文对训练计算病理视觉语言基础模型，展示超大原图局部切块检索与滑窗分割范式，并量化跨器官异质图库（R@1=40.0%）与同病种重复细胞切片库（TCGA-LUAD R@1=8.7%）的真实检索水位差异。",
+    "reuse_modules": [
+      "wsi_tile_retrieval_benchmark",
+      "homogeneous_microstructure_r1_baseline"
+    ]
+  },
+  {
+    "title": "PRIVER: Prompt-Stable Reciprocal Inter-Scale Visual Evidence Reranking for High-Resolution Remote-Sensing Imagery",
+    "venue": "Remote Sensing",
+    "venue_abbr": "Remote Sens.",
+    "year": 2026,
+    "paper_url": "https://doi.org/10.3390/rs18203476",
+    "code_url": null,
+    "note_path": "papers/notes/PRIVER_RemoteSensing2026.md",
+    "abstract_zh": "采用 25% 重叠滑窗切分高分辨率遥感大图并设计名义零重叠与贪心 NMS 对照实验，利用 IoM 互惠跨尺度图重排提升细粒度切片检索精度与去重独立目标召回。",
+    "reuse_modules": [
+      "overlap_25pct_sliding_window",
+      "zero_overlap_and_nms_control",
+      "reciprocal_iom_reranking"
+    ]
+  },
+  {
     "title": "Rethinking Contrastive Targets in Radiology Language-Image Pretraining",
     "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
     "venue_abbr": "NeurIPS",

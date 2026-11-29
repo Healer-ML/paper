@@ -12,13 +12,13 @@
 **专题导航：** [跨模态对齐中的负样本抑制](papers/negative-sample-suppression.md)（假负样本、噪声对应与代码核验）
 
 <details>
-<summary><strong>展开年度论文目录 · 333 篇（2021–2026）</strong></summary>
+<summary><strong>展开年度论文目录 · 337 篇（2021–2026）</strong></summary>
 
-**按年直达：** [2021 · 22篇](#year-2021) · [2022 · 27篇](#year-2022) · [2023 · 26篇](#year-2023) · [2024 · 72篇](#year-2024) · [2025 · 93篇](#year-2025) · [2026 · 93篇](#year-2026)
+**按年直达：** [2021 · 23篇](#year-2021) · [2022 · 27篇](#year-2022) · [2023 · 27篇](#year-2023) · [2024 · 73篇](#year-2024) · [2025 · 93篇](#year-2025) · [2026 · 94篇](#year-2026)
 
 
 <details id="year-2021">
-<summary>2021 · 22 篇</summary>
+<summary>2021 · 23 篇</summary>
 
 ### 通用图文检索与匹配 · 9 篇
 
@@ -49,10 +49,11 @@
 | Contextual Non-Local Alignment over Full-Scale Representation for Text-Based Person Search | 在多个尺度上联合对齐行人图像区域与文本片段，利用上下文非局部关系增强细粒度文本行人搜索。 | arXiv | [Code](https://github.com/TencentYoutuResearch/PersonReID-NAFS) |
 | Semantically Self-Aligned Network for Text-to-Image Part-aware Person Re-identification | 自动提取图像部位与文本短语的语义对应，并用多视角关系和排序损失提升文本行人检索。 | arXiv | [Code](https://github.com/zifyloo/SSAN) |
 
-### 遥感图文检索 · 2 篇
+### 遥感与跨视角检索 · 3 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [VIGOR: Cross-View Image Geo-Localization beyond One-to-One Retrieval](papers/notes/VIGOR_CVPR2021.md) | 打破无重叠一对一对齐假设，构建 50% 滑窗重叠航拍检索基准，定义半正样本 IoU 比例损失并同步汇报严格 R@1 与重叠覆盖 Hit Rate。 | CVPR | [Code](https://github.com/Jeff-Zilence/VIGOR) · [PDF](papers/pdfs/2021_CVPR_VIGOR_Beyond_One_to_One_Retrieval.pdf) |
 | Exploring a Fine-Grained Multiscale Method for Cross-Modal Remote Sensing Image Retrieval | 提取遥感影像多尺度显著特征并指导文本表示，缓解空间目标尺度与文本语义粒度不一致。 | TGRS | [Code](https://github.com/xiaoyuan1996/AMFMN) |
 | A Lightweight Multi-scale Crossmodal Text-Image Retrieval Method in Remote Sensing | 以轻量多尺度特征交互建模遥感影像与文本的局部语义对应，提升跨模态检索效率和细粒度匹配能力。 | TGRS | [Code](https://github.com/xiaoyuan1996/retrievalSystem) |
 
@@ -142,7 +143,7 @@
 </details>
 
 <details id="year-2023">
-<summary>2023 · 26 篇</summary>
+<summary>2023 · 27 篇</summary>
 
 ### 通用图文检索与匹配 · 5 篇
 
@@ -173,10 +174,11 @@
 | Dual Pseudo-Labels Interactive Self-Training for Semi-Supervised Visible-Infrared Person Re-Identification | 以双伪标签交互自训练利用未标注可见光和红外行人数据，改善跨模态身份检索。 | ICCV | [Code](https://github.com/XiangboYin/DPIS_SSVI-ReID) |
 | Towards Unified Text-based Person Retrieval: A Large-scale Multi-Attribute and Language Search Benchmark | 构建 MALS 大规模多属性、自然语言行人检索基准，并以属性—文本联合预训练改善跨数据集文本行人检索。 | ACM MM | [Code](https://github.com/Shuyu-XJTU/APTM) |
 
-### 遥感图文检索 · 6 篇
+### 遥感与跨视角检索 · 7 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [Sample4Geo: Hard Negative Sampling For Cross-View Geo-Localisation](papers/notes/Sample4Geo_ICCV2023.md) | 以对称 InfoNCE 结合空间近邻采样与动态特征相似度采样大幅刷新无重叠（CVUSA/CVACT）与滑窗重叠（VIGOR）检索纪录，并并列汇报含重叠严格 R@1 与屏蔽半正重叠干扰后的 Hit Rate。 | ICCV | [Code](https://github.com/Skyy93/Sample4Geo) · [PDF](papers/pdfs/2023_ICCV_Sample4Geo_Hard_Negative_Sampling.pdf) |
 | A Prior Instruction Representation Framework for Remote Sensing Image-text Retrieval | 将先验指令表示融入遥感图文检索，以指令语义引导专业描述与影像对齐。 | ACM MM | [Code](https://github.com/Zjut-MultimediaPlus/PIR-pytorch) |
 | Parameter-Efficient Transfer Learning for Remote Sensing Image-Text Retrieval | 在预训练 CLIP 中引入轻量遥感多模态适配器和混合对比目标，以较少参数适配领域检索。 | TGRS | [Code](https://github.com/ZhanYang-nwpu/PE-RSITR) |
 | Hypersphere-Based Remote Sensing Cross-Modal Text–Image Retrieval via Curriculum Learning | 在超球面空间学习遥感图文特征，并用课程策略逐步安排训练样本难度。 | TGRS | [Code](https://github.com/ZhangWeihang99/HVSA) |
@@ -208,7 +210,7 @@
 </details>
 
 <details id="year-2024">
-<summary>2024 · 72 篇</summary>
+<summary>2024 · 73 篇</summary>
 
 ### 通用图文与混合模态检索 · 4 篇
 
@@ -219,10 +221,11 @@
 | Composing Object Relations and Attributes for Image-Text Matching | 将目标、属性和关系组合成场景图式语义表示，改善复杂场景中的图文匹配与 Flickr30K/MSCOCO 双向检索。 | CVPR | [Code](https://github.com/vkhoi/cora_cvpr24) |
 | Cross-Modal and Uni-Modal Soft-Label Alignment for Image-Text Retrieval | 同时利用跨模态与模态内软标签建模样本关系，缓解漏标正例和假负例对图文检索训练的影响。 | AAAI | [Code](https://github.com/lerogo/aaai24_itr_cusa) |
 
-### 通用多模态检索 · 5 篇
+### 通用多模态与领域基础检索 · 6 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [Towards a Visual-Language Foundation Model for Computational Pathology (CONCH)](papers/notes/CONCH_NatMed2024.md) | 基于 117 万对组织病理图文预训练病理视觉语言基础模型，系统评测千兆像素切片切块分类、零样本分割及跨器官/同病种细胞切片双向检索 R@K。 | Nat. Med. | [Code](https://github.com/mahmoodlab/CONCH) · [PDF](papers/pdfs/2024_NatMed_CONCH_Computational_Pathology_VLM.pdf) |
 | VISTA: Visualized Text Embedding For Universal Multi-Modal Retrieval | 将图像信息转化为可与文本编码器交互的视觉 token，并以合成组合数据和分阶段训练构造通用多模态检索表示。 | ACL | [Code](https://github.com/FlagOpen/FlagEmbedding) |
 | PreFLMR: Scaling Up Fine-Grained Late-Interaction Multi-modal Retrievers | 构建 M2KR 多模态检索训练与评测套件，并以细粒度 late-interaction 检索器支持图文、图文问答等知识型检索任务。 | ACL | [Code](https://github.com/LinWeizheDragon/Retrieval-Augmented-Visual-Question-Answering) |
 | E5-V: Universal Embeddings with Multimodal Large Language Models | 将多模态大语言模型训练为通用嵌入器，通过多任务指令微调和对比学习支持图文及多模态检索。 | arXiv | [Code](https://github.com/kongds/E5-V) |
@@ -493,7 +496,7 @@
 </details>
 
 <details id="year-2026">
-<summary>2026 · 93 篇</summary>
+<summary>2026 · 94 篇</summary>
 
 ### 噪声对应与假负样本目标修正 · 7 篇
 
@@ -553,10 +556,11 @@
 | Unsupervised Cross-Modal Person Search via Text Style Normalization | 通过大模型生成风格统一的行人描述，并融合图文相似度与多模态聚类，在无标注场景下学习跨模态行人检索。 | Image Vis. Comput. | [Code](https://github.com/flychen321/TSN) |
 | Minimizing the Pretraining Gap: Domain-Aligned Text-Based Person Retrieval | 以领域感知扩散合成贴近真实数据的行人图文对，再通过多粒度区域—文本关系对齐缩小预训练与目标域差距。 | Pattern Recogn. | [Code](https://github.com/Shuyu-XJTU/MRA) |
 
-### 遥感图文检索 · 8 篇
+### 遥感图文检索 · 9 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [PRIVER: Prompt-Stable Reciprocal Inter-Scale Visual Evidence Reranking for High-Resolution Remote-Sensing Imagery](papers/notes/PRIVER_RemoteSensing2026.md) | 采用 25% 重叠滑窗切分高分遥感大图（并设名义零重叠与贪心 NMS 对照），构建基于 IoM 的互惠跨尺度图重排以提升局部视觉证据检索与去重目标召回。 | Remote Sens. | [Paper](https://doi.org/10.3390/rs18203476) |
 | Towards Discriminative and Consistent Cross-Modal Alignment for Remote Sensing Image–Text Retrieval | 结合判别性表示与一致性约束改善遥感影像和文本对齐，支持遥感图文双向检索。 | Remote Sens. | [Code](https://github.com/ADMIS-TONGJI/DCCA) |
 | Robust Remote Sensing Image–Text Retrieval with Noisy Correspondence | 联合建模局部对应和样本关系，在多种噪声配对比例下提升遥感图文检索稳健性。 | CVPR | [Code](https://github.com/MSFLabX/RRSITR) |
 | DFPR: Dynamic Fine-Grained Perceptive Bidirectional Image-Text Retrieval | 以实体、属性、关系和量词专家解析文本，并结合谱图滤波和双向校准提升遥感图文细粒度检索。 | ACM MM | [Code](https://github.com/24029100313/DFPR-Dynamic-Fine-Grained-Perceptive-Bidirectional-Image-Text-Retrieval) |
