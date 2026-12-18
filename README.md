@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Healer-ML 研究论文库</h1>
 <p><strong>Research Paper Library · 2021–2026</strong></p>
-<p><a href="#cross-modal">跨模态检索</a>　·　<a href="#fruit-counting">果实计数</a>　·　<a href="#micro-expression">微表情识别</a></p>
+<p><a href="#cross-modal">跨模态检索</a>　·　<a href="#fruit-counting">果实计数</a>　·　<a href="#micro-expression">微表情识别</a>　·　<a href="#msa">多模态情感分析</a></p>
 </div>
 
 ---
@@ -12,9 +12,9 @@
 **专题导航：** [跨模态对齐中的负样本抑制](papers/negative-sample-suppression.md)（假负样本、噪声对应与代码核验）
 
 <details>
-<summary><strong>展开年度论文目录 · 337 篇（2021–2026）</strong></summary>
+<summary><strong>展开年度论文目录 · 347 篇（2021–2026）</strong></summary>
 
-**按年直达：** [2021 · 23篇](#year-2021) · [2022 · 27篇](#year-2022) · [2023 · 27篇](#year-2023) · [2024 · 73篇](#year-2024) · [2025 · 93篇](#year-2025) · [2026 · 94篇](#year-2026)
+**按年直达：** [2021 · 23篇](#year-2021) · [2022 · 27篇](#year-2022) · [2023 · 27篇](#year-2023) · [2024 · 73篇](#year-2024) · [2025 · 93篇](#year-2025) · [2026 · 104篇](#year-2026)
 
 
 <details id="year-2021">
@@ -496,7 +496,9 @@
 </details>
 
 <details id="year-2026">
-<summary>2026 · 94 篇</summary>
+<summary>2026 · 104 篇</summary>
+
+[12 月更新的 10 篇检索论文与出处](papers/multimodal-sentiment-analysis.md#retrieval) · arXiv 按首次公开年份归档，资源栏的破折号表示未核实作者链接。
 
 ### 噪声对应与假负样本目标修正 · 7 篇
 
@@ -510,10 +512,13 @@
 | INTENT: Invariance and Discrimination-aware Noise Mitigation for Robust Composed Image Retrieval | 联合利用不变性和判别性缓解组合检索三元组噪声，区分真实修改意图与数据偏差。 | AAAI | [Code](https://github.com/iLearn-Lab/AAAI26-INTENT) |
 | HABIT: Chrono-Synergia Robust Progressive Learning Framework for Composed Image Retrieval | 逐步估计组合语义差异并适配修改幅度，以渐进式学习处理组合检索中的噪声三元组。 | AAAI | [Code](https://github.com/Lee-zixu/HABIT) |
 
-### 通用图文与交互式检索 · 5 篇
+### 通用图文与交互式检索 · 8 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [Accuracy Is Not a Threshold: Image-Text Matching Decisions on Retrieved Pairs](https://arxiv.org/abs/2612.20600) | 对比匹配分数重排与硬阈值过滤。两种匹配头的分类准确率相近，在人工复核的候选集上却产生相反的首位命中变化。 | arXiv 2612.20600 | — |
+| [Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching](https://arxiv.org/abs/2612.04324) | CLoSS 用 Coverage-Balance Estimator 测量图文覆盖差异，选择性补充信息不足的一侧，降低描述粒度差异对相似度的影响。 | arXiv 2612.04324 | — |
+| [Seeing Through Words: Controlling Visual Retrieval Quality with Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/243697ace81f57daef8737ff2c5cffd3-Abstract-Conference.html) | QCQC 用语言模型补充短查询中缺少的视觉细节，并显式表达图像质量偏好，减少同一句话对应多个视觉意图的歧义。 | ICLR 2026 | [仓库](https://github.com/Jianglin954/QCQC) |
 | CAST: Context-Aware Dynamic Latent Space Transformation for Interactive Text-to-Image Retrieval | 根据多轮交互中变化的用户意图动态变换共享潜在空间，捕获细粒度检索意图变化。 | CVPR | [Code](https://github.com/HuiGuanLab/CAST) |
 | Beyond Global Similarity: Multi-Conditional Retrieval for Fine-Grained Cross-Modal Understanding | 构建多条件细粒度检索基准，要求候选同时满足图像和文本中的互补约束。 | CVPR | [Code](https://github.com/EIT-NLP/MCMR) |
 | PinPoint: Evaluation of Composed Image Retrieval with Explicit Negatives, Multi-Image Queries, and Paraphrase Testing | 以显式困难负例、多图查询和文本改写测试评估组合检索模型的真实相关性判断能力。 | CVPR | [Code](https://github.com/pinterest/pinpoint-dataset) |
@@ -540,10 +545,12 @@
 | Rethinking Composed Image Retrieval Evaluation: A Fine-Grained Benchmark from Image Editing | 通过可控图像编辑构建覆盖五大类、十五子类的细粒度组合检索基准，揭示现有评测集和嵌入模型的能力缺口。 | ACL | [Code](https://github.com/SighingSnow/edir) |
 | Heterogeneous Uncertainty-Guided Composed Image Retrieval with Fine-Grained Probabilistic Learning | 分别估计参考图、修改文本质量与跨模态协调不确定性，并以细粒度概率嵌入提升组合检索鲁棒性。 | AAAI | [Code](https://github.com/tanghme0w/AAAI26-HUG) |
 
-### 文本行人检索 · 11 篇
+### 文本行人检索 · 13 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [Fully Automated Text-Image Synthesis for Robust Text-Based Person Retrieval](https://arxiv.org/abs/2612.12379) | TIPS 用 SPG 生成初始人物，IDPG 保持身份，再用多模态模型筛选合成图文对，补充低资源场景中的训练样本。 | arXiv 2612.12379 | — |
+| [STaG: Human-Annotation-Free Unsupervised Domain Adaptation for Text-Based Person Retrieval](https://arxiv.org/abs/2611.18172) | STaG 用 SATA 分离机器描述风格和身份语义，再以 HGMA 对齐跨域邻域，适用于目标域只有无标注图像的场景。 | arXiv 2611.18172 | — |
 | Cross-modal Fuzzy Alignment Network for Text-Aerial Person Retrieval and A Large-scale Benchmark | 以模糊匹配估计文本 token 的视觉可靠性，并利用地面图像桥接空中视角，构建空中行人文本检索基准。 | CVPR | [Code](https://github.com/Yifei-AHU/AERI-PEDES) |
 | Text-based Aerial-Ground Person Retrieval | 将文本行人检索扩展到空中和地面视角，研究跨视角域差异下的行人搜索。 | AAAI | [Code](https://github.com/Flame-Chasers/TAG-PR) |
 | Cross-Resolution Semantic Transfer for Robust Text-to-Image Person Retrieval | 在混合分辨率图库中迁移高分辨率语义证据并对齐排序分布，增强低清行人检索鲁棒性。 | ACM MM | [Code](https://github.com/AKADOUQ/CRST-Cross-Resolution-Semantic-Transfer-for-Robust-Text-to-Image-Person-Retrieval) |
@@ -556,10 +563,12 @@
 | Unsupervised Cross-Modal Person Search via Text Style Normalization | 通过大模型生成风格统一的行人描述，并融合图文相似度与多模态聚类，在无标注场景下学习跨模态行人检索。 | Image Vis. Comput. | [Code](https://github.com/flychen321/TSN) |
 | Minimizing the Pretraining Gap: Domain-Aligned Text-Based Person Retrieval | 以领域感知扩散合成贴近真实数据的行人图文对，再通过多粒度区域—文本关系对齐缩小预训练与目标域差距。 | Pattern Recogn. | [Code](https://github.com/Shuyu-XJTU/MRA) |
 
-### 遥感图文检索 · 9 篇
+### 遥感图文检索 · 11 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [HierGeo: Place-Aware Image-Text Retrieval for Earth Observation](https://arxiv.org/abs/2612.29418) | HierGeo 先约束国家或城市，再按语义排序。可避免将地物相似但地点不符的图像排在前面。 | arXiv 2612.29418 | [项目](https://mbzuai-oryx.github.io/HierGeo/) |
+| [Efficient Remote Sensing Image-Text Retrieval via Interaction-Free Recall and Text-Guided Reranking](https://arxiv.org/abs/2610.36756) | FTF 先用预计算的多粒度特征召回，再用无参数 BTIB 按文本重排候选，减少全库细粒度交互开销。 | arXiv 2610.36756 | — |
 | [PRIVER: Prompt-Stable Reciprocal Inter-Scale Visual Evidence Reranking for High-Resolution Remote-Sensing Imagery](papers/notes/PRIVER_RemoteSensing2026.md) | 采用 25% 重叠滑窗切分高分遥感大图（并设名义零重叠与贪心 NMS 对照），构建基于 IoM 的互惠跨尺度图重排以提升局部视觉证据检索与去重目标召回。 | Remote Sens. | [Paper](https://doi.org/10.3390/rs18203476) |
 | Towards Discriminative and Consistent Cross-Modal Alignment for Remote Sensing Image–Text Retrieval | 结合判别性表示与一致性约束改善遥感影像和文本对齐，支持遥感图文双向检索。 | Remote Sens. | [Code](https://github.com/ADMIS-TONGJI/DCCA) |
 | Robust Remote Sensing Image–Text Retrieval with Noisy Correspondence | 联合建模局部对应和样本关系，在多种噪声配对比例下提升遥感图文检索稳健性。 | CVPR | [Code](https://github.com/MSFLabX/RRSITR) |
@@ -570,10 +579,12 @@
 | Explicit Spatial Localization and Task-Adaptive Balancing for Remote Sensing Image-Text Retrieval | 以显式文本到区域定位和任务自适应平衡提升遥感图文检索的细粒度证据关联与可解释性。 | ISPRS JPRS | [Code](https://github.com/miaomiao101811-ui/SLB-Net) |
 | Benchmarking Composed Image Retrieval for Applied Earth Observation | 构建面向地球观测任务的组合图像检索基准，研究图像参考与文本编辑联合表达遥感目标的检索方式。 | arXiv | [Code](https://github.com/billpsomas/rscir) |
 
-### 通用多模态与文档检索 · 22 篇
+### 通用多模态与文档检索 · 24 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [Think Then Embed: Generative Context Improves Multimodal Embedding](https://proceedings.iclr.cc/paper_files/paper/2026/hash/057405fd73dd7ba7f32a7cb34fb7c7f5-Abstract-Conference.html) | TTE 先生成复杂查询的推理上下文，再由编码器据此生成向量，帮助处理需要组合多个条件的检索指令。 | ICLR 2026 | — |
+| [Beyond Text-Only: Towards Multimodal Table Retrieval in Open-World](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7422317f84e8c83e4c1ad2ff87e1e88e-Abstract-Conference.html) | TaR-ViR 直接检索表格图像，保留表头层级和单元格布局，避免线性化文本破坏结构。 | ICLR 2026 | [数据](https://github.com/Trustworthy-Information-Access/Tab-ViR) |
 | MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction | 以固定数量的可学习元 token 生成紧凑多向量表示，在细粒度匹配能力与大规模检索成本之间灵活权衡。 | ICLR | [Code](https://github.com/facebookresearch/MetaEmbed) |
 | RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal Image Retrieval | 构建强调功能、时间和因果推理的多模态图像检索基准，用于衡量模型超越表面相似度的检索能力。 | CVPR | [Code](https://github.com/amazon-science/rmir) |
 | ReMatch: Boosting Representation through Matching for Multimodal Retrieval | 将生成式匹配目标作为辅助训练信号，并学习多向量表示以增强多模态检索特征的判别性。 | CVPR | [Code](https://github.com/FireRedTeam/ReMatch) |
@@ -616,10 +627,11 @@
 |---|---|---|---|
 | StructAlign: Structured Cross-Modal Alignment for Continual Text-to-Video Retrieval | 以类别级 ETF 几何先验对齐文本和视频，并通过跨模态关系保持抑制持续学习中的模态漂移与灾难性遗忘。 | SIGIR | [Code](https://github.com/Mysteriousplayer/SIGIR26-StructAlign) |
 
-### 组合视频检索 · 3 篇
+### 组合视频检索 · 4 篇
 
 | 论文题目 | 摘要（中文释义） | 刊会简称 | 代码 |
 |---|---|---|---|
+| [OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b6c0e8e7cc029eed4253e3fda4ea958f-Abstract-Conference.html) | OmniCVR 区分视觉主导、音频主导和联合查询。AudioVLM2Vec 引入声音语义，区分画面相似但语音或环境声不同的视频。 | ICLR 2026 | — |
 | ReTrack: Evidence-Driven Dual-Stream Directional Anchor Calibration Network for Composed Video Retrieval | 通过双流方向性锚点校准整合参考视频、文本修改与检索证据，改善组合视频查询的目标定位。 | AAAI | [Code](https://github.com/iLearn-Lab/AAAI26-ReTrack) |
 | RELATE: Enhance Composed Video Retrieval via Minimal-Redundancy Hierarchical Collaboration | 解析修改文本的层次结构并稀疏化视频时序特征，减少冗余帧干扰，同时支持组合视频和图像检索。 | ICASSP | [Code](https://github.com/iLearn-Lab/ICASSP26-RELATE) |
 | COVA: Text-guided Composed Video Retrieval for Audio-Visual Content | 将文本引导的组合视频检索扩展到音视频内容，结合视听线索与修改指令检索目标视频。 | ICASSP | [Code](https://github.com/PerceptualAI-Lab/CoVA) |
@@ -1207,3 +1219,19 @@
 采集设备、帧率、样本规模、被试划分与标注设置待逐项核验后补充；目前不虚列未核验数据。
 
 </details>
+
+---
+
+<a id="msa"></a>
+## 04 · 多模态情感分析
+
+[2026 年专题全文](papers/multimodal-sentiment-analysis.md) · [12 月预印本](papers/multimodal-sentiment-analysis.md#dec) · [ACL 与 EMNLP](papers/multimodal-sentiment-analysis.md#published) · [ICLR 2026](papers/multimodal-sentiment-analysis.md#iclr)
+
+共 17 篇。12 篇研究情感极性或强度，另列 5 篇 ICLR 2026 情绪推理与评测论文。各组按问题、方法和证据来源整理。
+
+| 研究问题 | 代表方法 | 核心思路 |
+|---|---|---|
+| 语调和表情什么时候有用？ | IERA、UAER、HCG-MoE | 按语境筛选证据，估计组合效用，分解交互贡献 |
+| 缺失模态能否可靠恢复？ | HyDRA、DEAR、QA-MoE | 区分受损程度、重建可信度和输入质量 |
+| 图文相互矛盾怎么办？ | CCF-SACE、A2SI | 筛选跨模态证据，校准伪标签 |
+| 如何核查模型解释？ | AVERE、HitEmotion、EmotionHallucer | 检查声画依据、心理推理过程和虚构线索 |

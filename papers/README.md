@@ -4,7 +4,7 @@
 
 **Research Topics & Paper Collections**
 
-跨模态检索　·　果实计数　·　微表情识别
+跨模态检索　·　果实计数　·　微表情识别　·　多模态情感分析
 
 </div>
 
@@ -37,3 +37,11 @@
 **导航：** [论文目录](micro-expression-recognition.md#论文目录) · [数据集与采集信息](micro-expression-recognition.md#数据集与采集信息) · [专题首页](micro-expression-recognition.md)
 
 除保留 SOFP（Pattern Recogn., 2026）原条目外，已按方法方向补充 2025 年 11 篇、2026 年 10 篇有代码论文；另列出代码尚未核验的高相关工作，并标注不完整实现与 venue 核验边界。
+
+---
+
+## 04 · 多模态情感分析
+
+[2026 年专题全文](multimodal-sentiment-analysis.md) · [12 月预印本](multimodal-sentiment-analysis.md#dec) · [ACL 与 EMNLP](multimodal-sentiment-analysis.md#published) · [ICLR 2026](multimodal-sentiment-analysis.md#iclr)
+
+共 17 篇。12 篇研究情感极性或强度，另列 5 篇 ICLR 2026 情绪推理与评测论文。各组按问题、方法和证据来源整理。
